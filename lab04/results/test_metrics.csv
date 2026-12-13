@@ -1,0 +1,13 @@
+class,precision,recall,f1,support,model
+Birman,0.8125,0.8966,0.8525,29,baseline
+Ragdoll,0.8846,0.7931,0.8364,29,baseline
+german_shorthaired,1.0,1.0,1.0,29,baseline
+pug,1.0,1.0,1.0,29,baseline
+macro,0.9243,0.9224,0.9222,116,baseline
+accuracy,0.9224,0.9224,0.9224,116,baseline
+Birman,0.8333,0.8621,0.8475,29,gradual_aug
+Ragdoll,0.8571,0.8276,0.8421,29,gradual_aug
+german_shorthaired,1.0,1.0,1.0,29,gradual_aug
+pug,1.0,1.0,1.0,29,gradual_aug
+macro,0.9226,0.9224,0.9224,116,gradual_aug
+accuracy,0.9224,0.9224,0.9224,116,gradual_aug
