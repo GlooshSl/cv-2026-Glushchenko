@@ -13,6 +13,7 @@ variant_*/
 *.safetensors
 *.engine
 runs/
+yolo_data/
 checkpoints/
 lightning_logs/
 wandb/
